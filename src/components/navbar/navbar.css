@@ -1,0 +1,32 @@
+.nav{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    color: aliceblue;
+
+
+
+}
+
+.logo_ev{
+    font-size:42px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.nav_icons{
+    display: flex;
+    align-items: center;
+    gap: 90px;
+    font-size: 27px;
+    font-family: Poppins;
+    
+}
+
+.nav_contact{
+    border-radius: 50px;
+    background-color: aliceblue;
+    padding: 7px;
+    color: black;
+}
